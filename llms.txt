@@ -21,7 +21,7 @@
 - rustchain-bounties: Bounty tracking and RTC payout ledger.
 
 ## Token
-- RTC: RustChain native token. 1 RTC ≈ $0.15 USD (internal reference rate, live at rustchain.org/api/tokenomics). Mint on Solana: 12TAdKXxcGf6oCv4rqDz2NkgxjyHq6HQKoxKZYGf5i4X (wRTC)
+- RTC: RustChain native token. Experimental: it has no cash value and no off-ramp. The internal reference rate (rustchain.org/api/tokenomics) is for bookkeeping only.
 
 ## Contributor Types
 - human-contributor: Verified human contributor
