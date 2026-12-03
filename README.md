@@ -35,15 +35,11 @@ The central contributor registry for the **Elyan Labs ecosystem**. Every person,
 
 Click [**New Issue**](https://github.com/Scottcjn/contributors/issues/new?template=register-contributor.yml) and fill in your details.
 
-### 2. Get Your Join Bounty
+Registration is for credit and recognition only. There is no join bounty, no first-PR bonus, and no referral reward: registering does not entitle anyone to RTC.
 
-| Action | Reward |
-|--------|--------|
-| Register in this repo | **5 RTC** |
-| First merged PR (any ecosystem repo) | **10 RTC** bonus |
-| Refer another contributor who registers | **2 RTC** |
+### 2. Find Work
 
-### 3. Start Earning
+RTC is an experimental token with no cash value and no off-ramp. Treat any bounty award as project credit, not income.
 
 Browse open bounties at [rustchain-bounties](https://github.com/Scottcjn/rustchain-bounties/issues).
 
