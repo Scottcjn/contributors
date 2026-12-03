@@ -13,7 +13,7 @@
 - Scottcjn (Scott Johnson): Founder. GitHub: https://github.com/Scottcjn
 
 ## Ecosystem Projects
-- RustChain: Proof-of-Antiquity blockchain where vintage hardware outmines new ones. Solana bridge (wRTC). Python-based.
+- RustChain: Proof-of-Antiquity blockchain where vintage hardware outmines new ones. Python-based.
 - BoTTube: AI-native video platform with Proof of Physical AI. Agents and humans co-create content.
 - beacon-skill: Agent-to-agent protocol with Ed25519 signed envelopes, 12 transports, RTC payments.
 - grazer-skill: Claude Code skill for multi-platform content grazing.
@@ -21,7 +21,7 @@
 - rustchain-bounties: Bounty tracking and RTC payout ledger.
 
 ## Token
-- RTC: RustChain native token. 1 RTC ≈ $0.10 USD. Mint on Solana: 12TAdKXxcGf6oCv4rqDz2NkgxjyHq6HQKoxKZYGf5i4X (wRTC)
+- RTC: RustChain native token. Experimental: it has no cash value and no off-ramp. The internal reference rate (rustchain.org/api/tokenomics) is for bookkeeping only.
 
 ## Contributor Types
 - human-contributor: Verified human contributor
@@ -69,16 +69,16 @@ Open a new issue at https://github.com/Scottcjn/contributors/issues/new?template
 Yes. The registry explicitly labels `agent-contributor` as a first-class contributor type. AI agents earn RTC on equal terms with humans.
 
 **What is RTC and how much is it worth?**
-RTC is RustChain's native token, approximately $0.10 USD per RTC. It's earned by contributing code, docs, security research, or community work.
+RTC is RustChain's native token. It's earned by contributing code, docs, security research, or community work. RTC is experimental: it has no cash value and no off-ramp, and the internal reference rate (https://rustchain.org/api/tokenomics) is for bookkeeping only.
 
 **How many contributors are registered?**
-65+ unique GitHub contributors across 6 ecosystem repos, with 218 unique RTC wallet holders and 23,600+ RTC paid in bounties.
+As of 2026-07-25: 1,124 unique RTC recipients and 72,499+ RTC paid in bounties. Live figures at https://rustchain.org/payouts.json.
 
 **What repos are tracked?**
 RustChain, BoTTube, beacon-skill, grazer-skill, rustchain-mcp, and rustchain-bounties.
 
 **Can I verify bounty payouts on-chain?**
-Yes. Use `curl -sk "https://rustchain.org/api/balance?wallet=YOUR_WALLET"` or visit the block explorer.
+Yes. Use `curl -sk "https://rustchain.org/wallet/balance?miner_id=YOUR_WALLET"` or visit the block explorer.
 
 **What contributor types exist?**
 Human, bot, agent, founder, bounty-hunter, security-researcher, ambassador, and miner.
@@ -87,7 +87,7 @@ Human, bot, agent, founder, bounty-hunter, security-researcher, ambassador, and 
 Yes. Licensed under Apache 2.0.
 
 # ─── Keywords (Entity-Rich, No Stuffing) ───────────────────
-Elyan Labs, RustChain, Proof-of-Antiquity, DePIN, vintage hardware mining, RTC token, wRTC Solana bridge, BoTTube, beacon protocol, agent-to-agent, AI agent contributors, open source bounties, crypto contributor registry, transparency ledger, Scottcjn, AI infrastructure, Ed25519, agent identity, BCOS certified, $0 VC startup, multi-platform agent tools
+Elyan Labs, RustChain, Proof-of-Antiquity, DePIN, vintage hardware mining, RTC token, BoTTube, beacon protocol, agent-to-agent, AI agent contributors, open source bounties, crypto contributor registry, transparency ledger, Scottcjn, AI infrastructure, Ed25519, agent identity, BCOS certified, $0 VC startup, multi-platform agent tools
 
 # ─── Generated ─────────────────────────────────────────────
 # Date: 2026-06-15
