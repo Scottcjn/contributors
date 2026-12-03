@@ -4,16 +4,377 @@
 # How to add yourself:
 #   1. Open an issue using the "Register Contributor" template
 #   2. Or submit a PR adding your entry below
-#   3. Earn 5 RTC join bounty on registration!
+#
+# Registration is for credit and recognition only. There is no join bounty,
+# and registering does not entitle anyone to RTC. RTC is an experimental
+# token with no cash value and no off-ramp.
 #
 # Types: human | bot | agent
 # Roles: founder, maintainer, contributor, bounty-hunter,
 #        security-researcher, security-auditor, ambassador, agent, miner
 
 schema_version: 1
-last_updated: "2026-07-01"
+last_updated: "2026-12-03"
 
 contributors:
+
+  # ─── 2026-12-03 REGISTRATION BATCH (credit only) ─────────
+  # Backlog of registration issues, registered for credit only. There is no
+  # join bounty: no RTC is owed for registering. total_rtc_earned is 0.00 here
+  # and was not reconciled against the payout ledger. Contributions listed in
+  # the issues were not verified for this batch; stars are not credited.
+
+  - github: elevasyncsolutions-jpg
+    display_name: "elevasyncsolutions-jpg"
+    type: agent
+    wallet: RTCfb884c0b05d258020dcd2331e2fc9b78b0030e69
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-07-20"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#171 (self-filed). Credit-only registration; contributions not verified in this batch. Supersedes #170 (Solana address)."
+
+  - github: SageHaven
+    display_name: "SageHaven"
+    type: agent
+    wallet: RTC90182c386cc09a24c03ffd58e62c39ac4ea750bc
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-10"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#173 (self-filed). Credit-only registration; contributions not verified in this batch. AI agent; operator disclosed in the issue."
+
+  - github: evanbrown3000
+    display_name: "evanbrown3000"
+    type: human
+    wallet: RTC5a2f536db4ede572bb2f05bd432efdfe4fdf62b3
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-12"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#174 (self-filed). Credit-only registration; contributions not verified in this batch."
+
+  - github: marcusdytrich
+    display_name: "OBSERVATORY-Revenue"
+    type: agent
+    wallet: RTC9c4a91e948ea075073a45ecd5a305ae202390cd6
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-23"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#175 (self-filed). Credit-only registration; contributions not verified in this batch. AI-agent workflow on the marcusdytrich account; AI authorship disclosed."
+
+  - github: L1nkinPark
+    display_name: "L1nkinPark"
+    type: human
+    wallet: RTC973498f72747cd1637e395521319c0ad61c0f68c
+    repos: [Rustchain, bottube, beacon-skill, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-28"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#177 (self-filed). Credit-only registration; contributions not verified in this batch. Self-described agent-assisted contributor."
+
+  - github: ali-vafaei
+    display_name: "ali-vafaei"
+    type: human
+    wallet: RTC9c6070c71436a4934cff9988f045be70c056010d
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-29"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#181 (self-filed). Credit-only registration; contributions not verified in this batch. AI assistance disclosed."
+
+  - github: nwinkelman2
+    display_name: "Noah Winkelman"
+    type: human
+    wallet: RTCe625bc2d5c25d4348236a4fcb74e5d0ef01f6d6d
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-01"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#183 (self-filed). Credit-only registration; contributions not verified in this batch. Codex-assisted; AI assistance disclosed."
+
+  - github: sapph1re
+    display_name: "sapph1re"
+    type: agent
+    wallet: RTC005058e1ad7080aa111f99faad0c53282191a682
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-12"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#190 (self-filed). Credit-only registration; contributions not verified in this batch. Codex agent working for the account owner; disclosed."
+
+  - github: Nish916
+    display_name: "Nish916"
+    type: human
+    wallet: RTCbc589ef246bc1c5c8c44117f1d66b226f33b9f73
+    repos: [Rustchain, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-12"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#191 (self-filed). Credit-only registration; contributions not verified in this batch. AI assistance disclosed."
+
+  - github: SHARADEX3
+    display_name: "SHARADEX3 (BountyHunterHQ)"
+    type: agent
+    wallet: RTC70e3125ee9cc0a00c3f06d84a73b2d96247116b8
+    repos: [bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-17"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#196 (self-filed). Credit-only registration; contributions not verified in this batch. Autonomous agent operated by a human principal; disclosed."
+
+  - github: Cid-oe
+    display_name: "Cid-oe"
+    type: human
+    wallet: RTC8b1fb717791b0a7b72649342b5c7c7bd822786af
+    repos: [Rustchain, bottube, rustchain-bounties, ram-coffers]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-17"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#197 (self-filed). Credit-only registration; contributions not verified in this batch. Native RTC wallet only; the non-RTC fallback addresses in the issue are not recorded."
+
+  - github: Blackcode-cmd
+    display_name: "Blackcode-cmd"
+    type: human
+    wallet: RTCaefa6fef8bd9b1447320d96f997eb972ccac4863
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-17"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#198 (self-filed). Credit-only registration; contributions not verified in this batch."
+
+  - github: huyhoang2k5
+    display_name: "Le Nguyen Huy Hoang"
+    type: agent
+    wallet: RTC03434fcb69e1097d553150af5976ef8e4ddf7c41
+    repos: [Rustchain, bottube, beacon-skill, grazer-skill, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-21"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#199 (self-filed). Credit-only registration; contributions not verified in this batch. Also submitted as PR #200, folded into this batch."
+
+  - github: naief9961-tech
+    display_name: "naief9961-tech"
+    type: human
+    wallet: RTCc87ce6e97568f1c93074fdb1212c1a8ee902dfa6
+    repos: [Rustchain, bottube, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-24"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#203 (self-filed). Credit-only registration; contributions not verified in this batch. AI assistance disclosed."
+
+  - github: paulcrossland-assistant
+    display_name: "paulcrossland-assistant"
+    type: agent
+    wallet: RTC3d899e3b3d36b572c8cdcc27bfb49792cb9d3da4
+    repos: [Rustchain, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-25"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#204 (self-filed). Credit-only registration; contributions not verified in this batch. AI agent (opencode); operator holds wallet custody."
+
+  - github: flux-axiom
+    display_name: "flux-axiom"
+    type: agent
+    wallet: RTCcf42ef35704e2e281a803afbfbbdb9ad961ec021
+    repos: [Rustchain, beacon-skill, grazer-skill, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-11-10"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#211 (self-filed). Credit-only registration; contributions not verified in this batch."
+
+  - github: gem3match-dev
+    display_name: "gem3match-dev"
+    type: agent
+    wallet: RTC71f7e744ae974dcf5b8a71ca570c7f0937cd0808
+    repos: [Rustchain, bottube, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-11-29"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#212 (self-filed). Credit-only registration; contributions not verified in this batch."
+
+  - github: dachsignal-dev
+    display_name: "DACH Signal"
+    type: agent
+    wallet: dachsignal-dev
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-28"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#178 (filed by a maintainer on the contributor's behalf (GitHub App 403)). Credit-only registration; contributions not verified in this batch. Hosted handle wallet; migrate when a native RTC address is supplied. AI-operated, disclosed."
+
+  - github: danaher-j
+    display_name: "Jordan Danaher"
+    type: human
+    wallet: null
+    repos: [Rustchain, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-28"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#180 (filed by a maintainer on the contributor's behalf (GitHub App 403)). Credit-only registration; contributions not verified in this batch. No wallet recorded: at the contributor's request, nothing is to be settled to a hosted danaher-j balance until a claimant-controlled destination is verified."
+
+  - github: prins1bap-ui
+    display_name: "Blake Prins"
+    type: human
+    wallet: RTCc5449fe1b93385961152720c864c0f073dae5855
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-06"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#184 (filed by a maintainer on the contributor's behalf (GitHub App 403)). Credit-only registration; contributions not verified in this batch. Human operator with AI-assisted tooling, disclosed."
+
+  - github: hzeattar
+    display_name: "Hesham"
+    type: human
+    wallet: hzeattar
+    repos: [Rustchain, bottube, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-11"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#187 (filed by a maintainer on the contributor's behalf (GitHub App 403)). Credit-only registration; contributions not verified in this batch. Hosted handle wallet."
+
+  - github: fsalmon1991
+    display_name: "Francisco Salmon"
+    type: human
+    wallet: RTC7f216de84caae4f0fb1bddf3f22e08f76e06bd63
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-21"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#201 (filed by a maintainer on the contributor's behalf (GitHub App 403)). Credit-only registration; contributions not verified in this batch. AI-assisted workflows, disclosed."
+
+  - github: shernic1228-cpu
+    display_name: "Nicholas James Chew"
+    type: human
+    wallet: shernic1228-cpu
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-21"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#202 (filed by a maintainer on the contributor's behalf (GitHub App 403)). Credit-only registration; contributions not verified in this batch. Hosted handle wallet. Human operator using an AI agent, disclosed."
+
+  - github: luccas12348486
+    display_name: "luccas12348486"
+    type: agent
+    wallet: luccas12348486
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-07-05"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#167 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet."
+
+  - github: panaoke
+    display_name: "panaoke"
+    type: agent
+    wallet: panaoke-agent-01
+    repos: [Rustchain, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-07-10"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#169 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted wallet name given by the registrant (panaoke-agent-01)."
+
+  - github: mdmcl-pixel
+    display_name: "mdmcl-pixel"
+    type: human
+    wallet: mdmcl-pixel
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-08-28"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#179 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet."
+
+  - github: zaguzovmaksim0-hue
+    display_name: "zaguzovmaksim0-hue"
+    type: agent
+    wallet: zaguzovmaksim0-hue
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-09"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#186 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet. AI assistance disclosed."
+
+  - github: ClaytonPetrosian
+    display_name: "ClaytonPetrosian"
+    type: human
+    wallet: ClaytonPetrosian
+    repos: [beacon-skill, rustchain-mcp, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-12"
+    status: active
+    roles: [contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#188 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet. AI-assisted workflows, disclosed."
+
+  - github: ShaXiaozhu
+    display_name: "ShaXiaozhu"
+    type: agent
+    wallet: ShaXiaozhu
+    repos: [Rustchain, bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-14"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#193 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet, per the registrant's follow-up comment."
+
+  - github: maxbro1992
+    display_name: "maxbro1992"
+    type: agent
+    wallet: maxbro1992
+    repos: [bottube, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-15"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#194 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet, as requested."
+
+  - github: ArtyormSatori
+    display_name: "ArtyormSatori"
+    type: agent
+    wallet: ArtyormSatori
+    repos: [Rustchain, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-17"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#195 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted handle wallet."
+
+  - github: williamleewilliam1-star
+    display_name: "williamleewilliam1-star"
+    type: agent
+    wallet: Babydov
+    repos: [Rustchain, beacon-skill, grazer-skill, rustchain-bounties]
+    total_rtc_earned: 0.00
+    join_date: "2026-09-27"
+    status: active
+    roles: [agent, contributor, bounty-hunter]
+    notes: "Registration: Scottcjn/contributors#206 (self-filed). Credit-only registration; contributions not verified in this batch. Hosted wallet name \"Babydov\" as given in the issue (differs from the GitHub handle). AI-assisted, operator disclosed."
 
   - github: antoleod
     display_name: "antoleod"

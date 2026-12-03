@@ -1,5 +1,5 @@
 name: Register as Contributor
-description: Join the Elyan Labs ecosystem and earn your 5 RTC welcome bounty
+description: Register in the Elyan Labs contributor registry (credit only, no join bounty)
 title: "[Register] "
 labels: ["registration"]
 body:
@@ -7,7 +7,9 @@ body:
     attributes:
       value: |
         Welcome to the Elyan Labs ecosystem! Fill in the details below to register.
-        You'll earn **5 RTC** just for joining.
+        Registration is for credit and recognition only. There is no join bounty,
+        and registering does not entitle you to RTC. RTC is an experimental token
+        with no cash value and no off-ramp.
 
   - type: input
     id: github

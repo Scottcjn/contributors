@@ -13,19 +13,12 @@ If you're contributing to any Elyan Labs project for the first time:
 3. Select the **Register Contributor** template
 4. Fill in your details:
    - GitHub username
-   - Wallet address (for RTC rewards)
+   - Wallet address (optional; RTC wallet name or address)
    - Contribution type (human, bot, or agent)
 
-### 2. Earn RTC Tokens
+### 2. About RTC
 
-Contributors can earn RTC tokens through various activities:
-
-| Action | Reward |
-|--------|--------|
-| Register as contributor | 5 RTC |
-| First merged PR | 10 RTC bonus |
-| Refer another contributor | 2 RTC |
-| Submit bounty claims | Varies |
+Registration is for credit and recognition only. There is no join bounty, first-PR bonus, or referral reward. Bounty awards, where a bounty issue offers one, are set per issue. RTC is an experimental token with no cash value and no off-ramp.
 
 ### 3. Submit Bounties
 

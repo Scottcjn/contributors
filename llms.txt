@@ -55,8 +55,7 @@ The Elyan Labs Contributor Registry is a public transparency mechanism for a cry
 # ─── How to Join ───────────────────────────────────────────
 1. Open a registration issue using the template
 2. Provide GitHub handle, RTC wallet, and contributor type
-3. Earn 5 RTC for registration + 10 RTC bonus for first merged PR
-4. Refer others for 2 RTC per successful registration
+3. Registration is for credit only: there is no join bounty, first-PR bonus, or referral reward
 
 # ─── FAQ (Answer-First Format) ─────────────────────────────
 **What is the Elyan Labs Contributor Registry?**
